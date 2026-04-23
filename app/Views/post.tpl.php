@@ -44,8 +44,11 @@
             </div>
         </div>
         
-        <hr class="my-4">
+        <?php } else { ?>
+            <p>You must be logged in to leave a comment</p>
         <?php } ?>
+
+        <hr class="my-4">
         
         <div class="row mt-4">
             <div class="col-md-12">

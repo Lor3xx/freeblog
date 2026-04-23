@@ -63,6 +63,9 @@
                         </ul>
                         <?php else:  ?>
                         <ul class="navbar-nav me-auto mb-2 mb-md-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="/posts">Posts</a>
+                            </li>
                         </ul>
                         <ul class="navbar-nav mb-2 mb-md-0 align-items-right">
                             <li class="nav-item">

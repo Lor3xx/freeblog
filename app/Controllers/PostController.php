@@ -21,7 +21,6 @@ class PostController extends BaseController {
     }
 
     public function getPosts() {
-        $this->redirectIfNotLoggedIn();
         $posts = $this->post->all();
         $this->content = view('posts', ['posts' => $posts]);
     }
